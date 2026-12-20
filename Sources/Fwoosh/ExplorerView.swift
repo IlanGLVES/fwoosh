@@ -161,7 +161,7 @@ struct Treemap: View {
         let roomy = size.width > 62 && size.height > 40
         return VStack(alignment: .leading, spacing: 2) {
             if roomy {
-                Text(name).font(.system(size: 13, weight: .semibold)).lineLimit(size.height > 90 ? 2 : 1).truncationMode(.middle)
+                Text(name).font(.system(size: 13, weight: .semibold)).lineLimit(size.height > 90 && name.contains(" ") ? 2 : 1).truncationMode(.middle)
                 if size.height > 130 && size.width > 170 { Spacer(minLength: 0) }
                 Text(formatSize(bytes)).font(size.height > 130 && size.width > 170 ? Theme.display(min(30, size.width / 8)) : .system(size: 12))
                     .lineLimit(1).minimumScaleFactor(0.7)

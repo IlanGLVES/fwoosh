@@ -91,7 +91,7 @@ struct MapTile: View {
         Button { model.page = page } label: {
             VStack(alignment: .leading, spacing: 0) {
                 HStack(alignment: .top) {
-                    Text(page.title).font(.system(size: 15, weight: .semibold)).lineLimit(1)
+                    Text(page.title).font(.system(size: 15, weight: .semibold)).lineLimit(1).minimumScaleFactor(0.75)
                     Spacer(minLength: 6)
                     if busy { ProgressView().controlSize(.small).environment(\.colorScheme, .light) }
                     else { Image(systemName: page.icon).font(.system(size: 15, weight: .semibold)) }
