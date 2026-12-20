@@ -1,0 +1,3 @@
+NSDesktopFolderUsageDescription = "Pour trouver les captures, doublons et gros fichiers du Bureau.";
+NSDocumentsFolderUsageDescription = "Pour trouver les doublons et gros fichiers de Documents.";
+NSDownloadsFolderUsageDescription = "Pour trouver les installateurs et gros fichiers de Téléchargements.";

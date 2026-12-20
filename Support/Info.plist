@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>Fwoosh</string>
+<key>CFBundleDisplayName</key><string>Fwoosh</string>
+<key>CFBundleIdentifier</key><string>local.fwoosh.app</string>
+<key>CFBundleExecutable</key><string>Fwoosh</string>
+<key>CFBundleIconFile</key><string>AppIcon</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>1.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleDevelopmentRegion</key><string>en</string>
+<key>CFBundleLocalizations</key><array><string>en</string><string>fr</string></array>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSDesktopFolderUsageDescription</key><string>To find screenshots, duplicates and large files on the Desktop.</string>
+<key>NSDocumentsFolderUsageDescription</key><string>To find duplicates and large files in Documents.</string>
+<key>NSDownloadsFolderUsageDescription</key><string>To find installers and large files in Downloads.</string>
+</dict></plist>

@@ -1,0 +1,3 @@
+NSDesktopFolderUsageDescription = "To find screenshots, duplicates and large files on the Desktop.";
+NSDocumentsFolderUsageDescription = "To find duplicates and large files in Documents.";
+NSDownloadsFolderUsageDescription = "To find installers and large files in Downloads.";
